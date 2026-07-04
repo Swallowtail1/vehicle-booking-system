@@ -3,7 +3,7 @@
 ## Instalasi Project
 1. Clone Repository
 ```
-git clone <url-repository>
+git clone https://github.com/Swallowtail1/vehicle-booking-system.git
 cd vehicle-booking-system
 ```
 2. Install Dependency Laravel
